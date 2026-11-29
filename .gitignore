@@ -1,0 +1,11 @@
+# Données locales : contient les jetons d'accès des appareils, ne jamais publier
+data.json
+data.tmp
+config.json
+
+# Fichiers reçus
+recus/
+*.part
+
+__pycache__/
+*.pyc
